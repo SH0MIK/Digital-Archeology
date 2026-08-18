@@ -1,0 +1,54 @@
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=IBM+Plex+Mono:wght@400;500;600&display=swap");
+
+:root {
+  --basalt: #1b1815;
+  --basalt-2: #242019;
+  --bone: #e8e1d3;
+  --bone-dim: #b8b0a0;
+  --rust: #a3491f;
+  --ochre: #c89b3c;
+  --verdigris: #4c7a6e;
+  --line: #3a352c;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  padding: 0;
+  margin: 0;
+  background: var(--basalt);
+  color: var(--bone);
+  font-family: "IBM Plex Mono", monospace;
+}
+
+h1,
+h2,
+h3 {
+  font-family: "Fraunces", serif;
+  font-weight: 600;
+  margin: 0;
+}
+
+a {
+  color: var(--ochre);
+}
+
+::selection {
+  background: var(--rust);
+  color: var(--bone);
+}
+
+:focus-visible {
+  outline: 2px solid var(--ochre);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
